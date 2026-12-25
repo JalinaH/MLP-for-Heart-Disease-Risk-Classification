@@ -83,6 +83,10 @@ The dataset is small and comes from one source (Cleveland), so the results may n
 
 Janosi, A., Steinbrunn, W., Pfisterer, M., & Detrano, R. (1989). *Heart Disease* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C52P4X
 
+## License
+
+Released under the [MIT License](LICENSE). The dataset is not included and has its own terms on the UCI page.
+
 ## Author
 
 Jalina Hirushan · [Portfolio](https://jalina-hirushan.vercel.app/)
